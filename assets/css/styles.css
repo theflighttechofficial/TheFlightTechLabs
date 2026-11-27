@@ -318,6 +318,12 @@ ul { margin: 0; }
 .screen:has(img) { aspect-ratio: auto; border-style: solid; background: var(--bg-soft); grid-column: 1 / -1; }
 .screen:has(img) img { height: auto; object-fit: contain; }
 
+.related { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.related li { display: grid; gap: 2px; }
+.related span { color: var(--muted); font-size: .92rem; }
+.inline-links a + a::before { content: " · "; color: var(--muted); }
+.release-app a { color: inherit; }
+
 /* ---------- Changelog ---------- */
 .timeline { position: relative; display: grid; gap: 22px; padding-left: 28px; }
 .timeline::before { content: ""; position: absolute; left: 6px; top: 6px; bottom: 6px; width: 2px; background: var(--line); border-radius: 2px; }
@@ -374,7 +380,7 @@ ul { margin: 0; }
 
 /* ---------- Footer ---------- */
 .site-footer { border-top: 1px solid var(--line-soft); background: var(--bg-soft); margin-top: 40px; padding: 64px 0 28px; }
-.foot-grid { display: grid; grid-template-columns: 1.6fr repeat(3, 1fr); gap: 36px; }
+.foot-grid { display: grid; grid-template-columns: 1.6fr repeat(4, 1fr); gap: 36px; }
 .foot-grid p { color: var(--muted); font-size: .92rem; margin-top: 14px; max-width: 320px; }
 .foot-grid h5 { font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; color: var(--text-2); margin-bottom: 14px; }
 .foot-grid a { display: block; color: var(--muted); font-size: .93rem; padding: 4px 0; }

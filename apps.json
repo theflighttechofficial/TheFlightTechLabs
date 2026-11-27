@@ -22,8 +22,10 @@
     "requirements": "Windows 10 or Windows 11, 64-bit. Ollama for local AI (the setup wizard installs it and the models). 8 GB RAM or more recommended; a GPU with 5 GB VRAM or more enables the larger Qwen3 4B model.",
     "size": "123 MB",
     "releaseDate": "2026-11-21",
+    "status": "available",
     "file": "https://github.com/theflighttechofficial/ResumeForge-AI-WindowsApp/releases/download/V1.0%2C2/ResumeForgeAI-Setup.exe",
     "fileName": "ResumeForgeAI-Setup-1.0.2.exe",
+    "downloadLabel": "Download for Windows",
     "screenshots": [],
     "releaseNotes": "Updated Windows installer.",
     "changelog": [
@@ -52,9 +54,7 @@
           "Multi-account local sign-in with recovery codes and Privacy Center."
         ]
       }
-    ],
-    "status": "available",
-    "downloadLabel": "Download for Windows"
+    ]
   },
   {
     "id": "fridgechef-ai",

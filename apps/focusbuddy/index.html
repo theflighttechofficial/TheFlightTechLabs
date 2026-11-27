@@ -23,6 +23,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
   <script src="/assets/js/main.js" defer></script>
+  <!-- ftl:app-jsonld --><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FocusBuddy","description":"A tiny 3D companion that nudges you back to work.","url":"https://theflighttechlabs.vercel.app/apps/focusbuddy","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows","softwareVersion":"2.3.0","datePublished":"2026-11-13","fileSize":"78 MB","downloadUrl":"https://theflighttechlabs.vercel.app/download/focusbuddy","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"The Flight Tech Labs","url":"https://theflighttechlabs.vercel.app/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://theflighttechlabs.vercel.app/"},{"@type":"ListItem","position":2,"name":"Apps","item":"https://theflighttechlabs.vercel.app/apps"},{"@type":"ListItem","position":3,"name":"FocusBuddy","item":"https://theflighttechlabs.vercel.app/apps/focusbuddy"}]}</script><!-- /ftl:app-jsonld -->
 </head>
 <body>
 
@@ -89,13 +91,24 @@
 
           <div class="panel">
             <h2>Version history</h2>
-            <p class="muted" style="margin:0">Latest pre-release: <strong style="color:var(--text)" data-bind="version"></strong>. <a href="/changelog">View full changelog</a>.</p>
+            <p class="muted" style="margin:0">Latest release: <strong style="color:var(--text)" data-bind="version"></strong>. <a href="/changelog">View full changelog</a>.</p>
           </div>
+
+          <!-- ftl:related-apps -->
+          <div class="panel">
+            <h2>More from The Flight Tech Labs</h2>
+            <ul class="related">
+              <li><a href="/apps/resumeforge-ai"><strong>ResumeForge AI</strong></a><span>Offline-first ATS resume engineer for Windows.</span></li>
+              <li><a href="/apps/fridgechef-ai"><strong>FridgeChef AI</strong></a><span>Snap your fridge. Cook what you have.</span></li>
+            </ul>
+            <p class="muted" style="margin:14px 0 0">Browse <a href="/apps">all apps</a>, our live <a href="/projects">web projects</a>, the <a href="/install">install guide</a> and the <a href="/changelog">changelog</a>.</p>
+          </div>
+          <!-- /ftl:related-apps -->
         </div>
 
         <aside class="dl-panel">
           <div class="panel">
-            <a class="btn btn-primary btn-block" data-href href="https://github.com/theflighttechofficial/FocusBuddy-AI-Companion/releases/download/V1.0.0/FocusBuddy-Setup-2.3.0.exe" download="FocusBuddy-Setup-2.3.0.exe">
+            <a class="btn btn-primary btn-block" data-href href="/download/focusbuddy">
               <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
               Download pre-release
             </a>
@@ -114,7 +127,7 @@
             </dl>
           </div>
 
-          <div class="callout warn" style="margin-top:20px">
+          <div class="callout warn" style="margin-top:20px" data-show-status="prerelease">
             <div><strong>Pre-release</strong><br>This is an early build. Some features may change or have bugs. Found one? <a href="/contact">Tell us</a>.</div>
           </div>
         </aside>
@@ -130,6 +143,7 @@
           <a class="brand" href="/"><span class="logo">FT</span>The Flight Tech Labs</a>
           <p>Practical apps and web projects. Built in-house, shipped with clear versions and honest notes.</p>
         </div>
+        <div><h5>Apps</h5><!-- ftl:footer-apps --><a href="/apps/resumeforge-ai">ResumeForge AI</a><a href="/apps/fridgechef-ai">FridgeChef AI</a><a href="/apps/focusbuddy">FocusBuddy</a><!-- /ftl:footer-apps --></div>
         <div><h5>Product</h5><a href="/apps">Apps</a><a href="/install">Install guide</a><a href="/changelog">Changelog</a><a href="/projects">Projects</a></div>
         <div><h5>Help</h5><a href="/faq">FAQ</a><a href="/contact">Contact</a><a href="/about">About</a></div>
         <div><h5>Legal</h5><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>

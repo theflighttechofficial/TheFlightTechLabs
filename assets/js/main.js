@@ -61,7 +61,8 @@
 
   // Fill a detail page from data-attributes.
   //   [data-bind="field"]      -> textContent = app[field]
-  //   [data-href]              -> href = app.file, download = app.fileName
+  //   [data-href]              -> download button: link, file name and label, or "Coming soon"
+  //   [data-show-status="a b"] -> shown only when app.status is one of the listed values
   //   [data-list="field"]      -> <li> items from app[field] array (hidden if empty)
   //   [data-screens]           -> screenshot grid from app.screenshots (placeholder if empty)
   function fillDetail(app, root) {
@@ -70,9 +71,24 @@
       el.textContent = v == null || v === '' ? el.getAttribute('data-fallback') || '' : v;
     });
     root.querySelectorAll('[data-href]').forEach(function (el) {
-      if (!app.file) return; // not released: the page keeps its "Coming soon" button
+      var hint = el.parentNode.querySelector('.hint');
+      if (!app.file) {
+        el.removeAttribute('href');
+        el.removeAttribute('download');
+        el.classList.add('is-disabled');
+        el.setAttribute('aria-disabled', 'true');
+        el.textContent = 'Coming soon';
+        if (hint) hint.textContent = 'Not released yet. The download appears here at first release.';
+        return;
+      }
+      el.classList.remove('is-disabled');
+      el.removeAttribute('aria-disabled');
       el.setAttribute('href', app.file);
       el.setAttribute('download', app.fileName || '');
+      el.innerHTML = DL_ICON + ' ' + esc(app.downloadLabel || 'Download for Windows');
+    });
+    root.querySelectorAll('[data-show-status]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-show-status').split(' ').indexOf(app.status || 'available') < 0;
     });
     root.querySelectorAll('[data-list]').forEach(function (el) {
       var items = app[el.getAttribute('data-list')] || [];
@@ -98,7 +114,7 @@
     root.innerHTML = items.map(function (x) {
       return (
         '<article class="release">' +
-          '<div class="release-app">' + esc(x.app.name) + '</div>' +
+          '<div class="release-app"><a href="/apps/' + esc(x.app.slug || x.app.id) + '">' + esc(x.app.name) + '</a></div>' +
           '<div class="release-head"><h3>Version ' + esc(x.r.version) + '</h3>' +
           (x.r.date ? '<span class="muted">' + esc(x.r.date) + '</span>' : '') + '</div>' +
           '<ul>' + (x.r.notes || []).map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul>' +

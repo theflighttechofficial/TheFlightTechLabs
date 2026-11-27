@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin | The Flight Tech Labs</title>
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/admin/admin.css">
+  <script src="/admin/admin.js" defer></script>
+</head>
+<body class="admin">
+
+  <!-- Sign in -->
+  <main id="login-view" class="login" hidden>
+    <form class="panel login-card" id="login-form" novalidate>
+      <a class="brand" href="/"><span class="logo">FT</span>The Flight Tech Labs</a>
+      <h1>Admin sign-in</h1>
+      <p class="muted">Edit apps, download links and projects. Visitors never need to sign in.</p>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+      </div>
+      <p class="form-error" id="login-error" role="alert" hidden></p>
+      <button class="btn btn-primary btn-block" type="submit">Sign in</button>
+      <a class="muted small" href="/">Back to the site</a>
+    </form>
+  </main>
+
+  <!-- Editor -->
+  <div id="app-view" hidden>
+    <header class="admin-bar">
+      <div class="wrap admin-bar-inner">
+        <a class="brand" href="/" target="_blank" rel="noopener"><span class="logo">FT</span><span>Admin</span></a>
+        <nav class="tabs" role="tablist" aria-label="Sections">
+          <button role="tab" data-tab="downloads" aria-selected="true">Downloads</button>
+          <button role="tab" data-tab="apps" aria-selected="false">Apps</button>
+          <button role="tab" data-tab="projects" aria-selected="false">Projects</button>
+        </nav>
+        <div class="bar-actions">
+          <span class="save-state" id="save-state">Loading...</span>
+          <button class="btn btn-ghost btn-sm" id="discard-btn" type="button" hidden>Discard</button>
+          <button class="btn btn-primary btn-sm" id="publish-btn" type="button" disabled>Publish changes</button>
+          <button class="btn btn-ghost btn-sm" id="logout-btn" type="button">Sign out</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <div class="notice" id="notice" hidden></div>
+    </div>
+
+    <main class="wrap admin-main">
+      <section data-panel="downloads">
+        <div class="section-head">
+          <h1 class="h2">Downloads</h1>
+          <p>Swap the download link for an app when you ship a new release. Check the link, fill in the version, then publish.</p>
+        </div>
+        <div class="dl-list" id="dl-list"></div>
+      </section>
+
+      <section data-panel="apps" hidden>
+        <div class="section-head">
+          <h1 class="h2">Apps</h1>
+          <p>Everything shown on the app cards and app pages. New apps get their own page when you publish.</p>
+        </div>
+        <div class="split">
+          <aside class="side">
+            <ul class="item-list" id="app-list"></ul>
+            <button class="btn btn-ghost btn-sm btn-block" id="add-app" type="button">+ Add app</button>
+          </aside>
+          <div id="app-editor"></div>
+        </div>
+      </section>
+
+      <section data-panel="projects" hidden>
+        <div class="section-head">
+          <h1 class="h2">Projects</h1>
+          <p>Your live websites on the Projects page and the home page.</p>
+        </div>
+        <div id="site-list" class="stack"></div>
+        <button class="btn btn-ghost" id="add-site" type="button">+ Add project</button>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="dialog" class="panel dialog"></dialog>
+  <div class="toast-zone" id="toasts" aria-live="polite"></div>
+</body>
+</html>

@@ -23,6 +23,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
   <script src="/assets/js/main.js" defer></script>
+  <!-- ftl:app-jsonld --><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ResumeForge AI","description":"Offline-first ATS resume engineer for Windows.","url":"https://theflighttechlabs.vercel.app/apps/resumeforge-ai","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows","softwareVersion":"1.0.2","datePublished":"2026-11-21","fileSize":"123 MB","downloadUrl":"https://theflighttechlabs.vercel.app/download/resumeforge-ai","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"The Flight Tech Labs","url":"https://theflighttechlabs.vercel.app/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://theflighttechlabs.vercel.app/"},{"@type":"ListItem","position":2,"name":"Apps","item":"https://theflighttechlabs.vercel.app/apps"},{"@type":"ListItem","position":3,"name":"ResumeForge AI","item":"https://theflighttechlabs.vercel.app/apps/resumeforge-ai"}]}</script><!-- /ftl:app-jsonld -->
 </head>
 <body>
 
@@ -92,11 +94,22 @@
             <h2>Version history</h2>
             <p class="muted" style="margin:0">Latest release: <strong style="color:var(--text)" data-bind="version"></strong>. <a href="/changelog">View full changelog</a>.</p>
           </div>
+
+          <!-- ftl:related-apps -->
+          <div class="panel">
+            <h2>More from The Flight Tech Labs</h2>
+            <ul class="related">
+              <li><a href="/apps/fridgechef-ai"><strong>FridgeChef AI</strong></a><span>Snap your fridge. Cook what you have.</span></li>
+              <li><a href="/apps/focusbuddy"><strong>FocusBuddy</strong></a><span>A tiny 3D companion that nudges you back to work.</span></li>
+            </ul>
+            <p class="muted" style="margin:14px 0 0">Browse <a href="/apps">all apps</a>, our live <a href="/projects">web projects</a>, the <a href="/install">install guide</a> and the <a href="/changelog">changelog</a>.</p>
+          </div>
+          <!-- /ftl:related-apps -->
         </div>
 
         <aside class="dl-panel">
           <div class="panel">
-            <a class="btn btn-primary btn-block" data-href href="https://github.com/theflighttechofficial/ResumeForge-AI-WindowsApp/releases/download/V1.0%2C2/ResumeForgeAI-Setup.exe" download="ResumeForgeAI-Setup-1.0.2.exe">
+            <a class="btn btn-primary btn-block" data-href href="/download/resumeforge-ai">
               <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
               Download for Windows
             </a>
@@ -131,6 +144,7 @@
           <a class="brand" href="/"><span class="logo">FT</span>The Flight Tech Labs</a>
           <p>Practical apps and web projects. Built in-house, shipped with clear versions and honest notes.</p>
         </div>
+        <div><h5>Apps</h5><!-- ftl:footer-apps --><a href="/apps/resumeforge-ai">ResumeForge AI</a><a href="/apps/fridgechef-ai">FridgeChef AI</a><a href="/apps/focusbuddy">FocusBuddy</a><!-- /ftl:footer-apps --></div>
         <div><h5>Product</h5><a href="/apps">Apps</a><a href="/install">Install guide</a><a href="/changelog">Changelog</a><a href="/projects">Projects</a></div>
         <div><h5>Help</h5><a href="/faq">FAQ</a><a href="/contact">Contact</a><a href="/about">About</a></div>
         <div><h5>Legal</h5><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
