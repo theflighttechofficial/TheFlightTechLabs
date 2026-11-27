@@ -143,14 +143,14 @@
       "100% local: no cloud account, no upload. Window titles, full URLs, keystrokes and screenshots are never stored",
       "Light and dark themes, Ctrl+K command search, local profiles with an optional PIN, and a tray icon"
     ],
-    "version": "2.3.0",
+    "version": "2.3.1",
     "platform": "Windows 10 / 11",
     "requirements": "Windows 10 or Windows 11. Installs for your user only, with no administrator rights. Optional: the FocusBuddy Connector browser extension for exact website detection.",
     "size": "78 MB",
-    "releaseDate": "2026-11-13",
+    "releaseDate": "2026-11-27",
     "status": "prerelease",
-    "file": "https://github.com/theflighttechofficial/FocusBuddy-AI-Companion/releases/download/V1.0.0/FocusBuddy-Setup-2.3.0.exe",
-    "fileName": "FocusBuddy-Setup-2.3.0.exe",
+    "file": "https://github.com/theflighttechofficial/FocusBuddy-AI-Companion/releases/download/V2.3.1/FocusBuddy-Setup-2.3.0.exe",
+    "fileName": "FocusBuddy-Setup-2.3.1.exe",
     "downloadLabel": "Download pre-release",
     "screenshots": [
       {
@@ -158,8 +158,15 @@
         "alt": "The eight FocusBuddy companions: cat, dog, fox, rabbit, robot, Study Buddy, Study Girl and Saree Girl"
       }
     ],
-    "releaseNotes": "Pre-release 2.3.0. Expect rough edges, and send us feedback.",
+    "releaseNotes": "New Model changes and better optimization for low-end PC's",
     "changelog": [
+      {
+        "version": "2.3.1",
+        "date": "2026-11-27",
+        "notes": [
+          "New Model changes and better optimization for low-end PC's"
+        ]
+      },
       {
         "version": "2.3.0 (pre-release)",
         "date": "2026-11-13",
