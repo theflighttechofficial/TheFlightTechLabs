@@ -14,11 +14,18 @@ const blobSha = (text) => {
 
 // ---------- GitHub ----------
 function githubStore() {
-  const token = process.env.GITHUB_TOKEN;
-  const repo = process.env.GITHUB_REPO;
-  const branch = process.env.GITHUB_BRANCH || 'main';
-  if (!token || !/^[\w.-]+\/[\w.-]+$/.test(repo || '')) {
-    throw new HttpError(503, 'Saving is not set up. Set GITHUB_TOKEN and GITHUB_REPO in Vercel.');
+  const token = (process.env.GITHUB_TOKEN || '').trim();
+  // accept "owner/repo" as well as a pasted https://github.com/owner/repo(.git) link
+  const repo = (process.env.GITHUB_REPO || '').trim()
+    .replace(/^https?:\/\/github\.com\//i, '').replace(/\.git$/i, '').replace(/\/+$/, '');
+  const branch = (process.env.GITHUB_BRANCH || '').trim() || 'main';
+  if (!token) {
+    throw new HttpError(503, 'Saving is not set up: GITHUB_TOKEN is missing in this deployment. Add it in Vercel for the Production environment, then redeploy.');
+  }
+  if (!/^[\w.-]+\/[\w.-]+$/.test(repo)) {
+    throw new HttpError(503, repo
+      ? 'Saving is not set up: GITHUB_REPO is "' + repo + '". It must look like theflighttechofficial/TheFlightTechLabs.'
+      : 'Saving is not set up: GITHUB_REPO is missing in this deployment. Add it in Vercel for the Production environment, then redeploy.');
   }
   const base = 'https://api.github.com/repos/' + repo;
 
