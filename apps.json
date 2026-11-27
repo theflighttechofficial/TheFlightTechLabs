@@ -74,14 +74,14 @@
       "Your API key is stored only on your device",
       "Material You theming: pick one colour and it tints the whole app"
     ],
-    "version": "1.2.0",
+    "version": "1.3.0",
     "platform": "Android · Web",
     "requirements": "Android 7.0 (API 24) or newer. Optional: your own AI provider API key for photo reading and cloud recipes.",
     "size": "5.2 MB",
-    "releaseDate": "2026-11-18",
+    "releaseDate": "2026-11-27",
     "status": "available",
-    "file": "https://github.com/theflighttechofficial/FridgeChef-AI/releases/download/V1.2.0/app-debug.apk",
-    "fileName": "FridgeChefAI-1.2.0.apk",
+    "file": "https://github.com/theflighttechofficial/FridgeChef-AI/releases/download/V1.3.0/app-debug.apk",
+    "fileName": "FridgeChefAI-1.3.0.apk",
     "downloadLabel": "Download for Android",
     "screenshots": [
       {
@@ -91,6 +91,13 @@
     ],
     "releaseNotes": "\"Indian food first\" switch and 159 more Indian dishes, including 43 Tamil dishes.",
     "changelog": [
+      {
+        "version": "1.3.0",
+        "date": "2026-11-27",
+        "notes": [
+          "New release."
+        ]
+      },
       {
         "version": "1.2.0",
         "date": "2026-11-18",
