@@ -186,5 +186,43 @@
         ]
       }
     ]
+  },
+  {
+    "id": "winisland",
+    "slug": "winisland",
+    "name": "WinIsland",
+    "monogram": "WI",
+    "tagline": "A smarter, more dynamic desktop experience for Windows.",
+    "description": "WinIsland transforms your Windows desktop with a sleek, interactive dynamic island that brings essential controls and information together in one place.\n\nControl your music, view album artwork, monitor audio activity, manage timers and Pomodoro sessions, track battery and system status, and access notifications, clipboard items, and quick controls through a unified desktop interface.\n\nFeaturing smooth spring animations, contextual HUDs, and a modern design, WinIsland makes everyday desktop interactions more intuitive, accessible, and enjoyable.\n\nBuilt for Windows. Designed to make your desktop work smarter.",
+    "features": [
+      "Dynamic Island-style desktop interface for Windows",
+      "Eight interactive 3D companion characters",
+      "Smooth animations and contextual desktop HUDs",
+      "Music controls with album artwork display",
+      "Real-time audio visualisation",
+      "Volume controls and audio activity monitoring",
+      "Pomodoro timer and productivity sessions",
+      "Battery and system status monitoring",
+      "Notification management and quick access",
+      "Clipboard and file shelf for faster access",
+      "Calendar and timer integration",
+      "Microphone and call activity indicators",
+      "Browser extension with distraction detection",
+      "Focus sessions with user-confirmed distraction management",
+      "Lightweight desktop experience with performance optimisations",
+      "Native Windows integration and modern interface"
+    ],
+    "version": "1.0.0",
+    "platform": "Windows 10 / 11 (64-bit)",
+    "requirements": "4GB system ram\nIntel Pentium N3700 or higher\nNo graphics card required/ integrated",
+    "size": "30MB",
+    "releaseDate": "2026-12-03",
+    "status": "available",
+    "file": "https://github.com/theflighttechofficial/WinIsland-Dynamic-island-for-windows/releases/tag/V1.0.0",
+    "fileName": "WinIsland",
+    "downloadLabel": "Download for Windows",
+    "screenshots": [],
+    "releaseNotes": "Winisland- A modern dynamic island/notch for windows that replicates the apple version and works natively and incorporates all functionalities",
+    "changelog": []
   }
 ]
