@@ -219,17 +219,26 @@
       "Lightweight desktop experience with performance optimisations",
       "Native Windows integration and modern interface"
     ],
-    "version": "1.0.0",
+    "version": "1.0.1",
     "platform": "Windows 10 / 11 (64-bit)",
     "requirements": "4GB system ram\nIntel Pentium N3700 or higher\nNo graphics card required/ integrated",
     "size": "30MB",
-    "releaseDate": "2026-12-03",
+    "releaseDate": "2026-12-13",
     "status": "available",
-    "file": "https://github.com/theflighttechofficial/WinIsland-Dynamic-island-for-windows/releases/tag/V1.0.0",
+    "file": "https://github.com/theflighttechofficial/WinIsland-Dynamic-island-for-windows/releases/tag/V1.0.1",
     "fileName": "WinIsland",
     "downloadLabel": "Download for Windows",
     "screenshots": [],
-    "releaseNotes": "Winisland- A modern dynamic island/notch for windows that replicates the apple version and works natively and incorporates all functionalities",
-    "changelog": []
+    "releaseNotes": "New updated Live morph orb in island, improved animations, added functionalites,",
+    "changelog": [
+      {
+        "version": "1.0.1",
+        "date": "2026-12-13",
+        "notes": [
+          "New updated Live morph orb in island, improved animations, added functionalites,",
+          "PS: DO INSTALL THE WINISLAND AND THE SETTINGS TOGETHER FROM GITHUB."
+        ]
+      }
+    ]
   }
 ]
