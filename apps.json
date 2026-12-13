@@ -17,18 +17,25 @@
       "Zero telemetry, a Privacy Center to inspect or erase your data, and ATS-safe PDF and DOCX export",
       "Windows 11 look with Mica backdrop, Snap Layouts, dark mode and a Ctrl+K command palette"
     ],
-    "version": "1.0.2",
+    "version": "1.0.3",
     "platform": "Windows 10 / 11 (64-bit)",
     "requirements": "Windows 10 or Windows 11, 64-bit. Ollama for local AI (the setup wizard installs it and the models). 8 GB RAM or more recommended; a GPU with 5 GB VRAM or more enables the larger Qwen3 4B model.",
     "size": "123 MB",
-    "releaseDate": "2026-11-21",
+    "releaseDate": "2026-12-13",
     "status": "available",
-    "file": "https://github.com/theflighttechofficial/ResumeForge-AI-WindowsApp/releases/download/V1.0%2C2/ResumeForgeAI-Setup.exe",
-    "fileName": "ResumeForgeAI-Setup-1.0.2.exe",
+    "file": "https://github.com/theflighttechofficial/ResumeForge-AI-WindowsApp/releases/download/V1.0.3/ResumeForgeAI-Setup.exe",
+    "fileName": "ResumeForgeAI-Setup-1.0.3.exe",
     "downloadLabel": "Download for Windows",
     "screenshots": [],
-    "releaseNotes": "Updated Windows installer.",
+    "releaseNotes": "Better Text extraction and enhanced user experience",
     "changelog": [
+      {
+        "version": "1.0.3",
+        "date": "2026-12-13",
+        "notes": [
+          "Better Text extraction and enhanced user experience"
+        ]
+      },
       {
         "version": "1.0.2",
         "date": "2026-11-21",
